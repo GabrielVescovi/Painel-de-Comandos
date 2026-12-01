@@ -1,4 +1,5 @@
- insert into config_teclas values  ('1', '208', '1', '', 'Informar Observação', '[INFORMAR OBSERVACAO]', now(), 'F', 'F');
+Delete From Config_teclas;
+insert into config_teclas values  ('1', '208', '1', '', 'Informar Observação', '[INFORMAR OBSERVACAO]', now(), 'F', 'F');
  insert into config_teclas values  ('1', '308', '1', '', 'Reiniciar CISSLive PDV', '[REINICIAR CISSLIVE PDV]', now(), 'F', 'F');
  insert into config_teclas values  ('1', '1', '1', 'Key_Escape', 'Cancelar', '[LIMPA] ', now(), 'F', 'T');
  insert into config_teclas values  ('1', '2', '1', 'Key_F6', 'Cancelar Nota', '[CANCELA CUPOM] ', now(), 'F', 'F');
@@ -105,3 +106,4 @@
  insert into config_teclas values  ('1', '315', '1', '', 'Informar Voucher', '[INFORMAR_VOUCHER] ', now(), 'F', 'F');
  insert into config_teclas values  ('1', '316', '1', '', 'Revendedor', '[REVENDEDOR] ', now(), 'F', 'F');
  insert into config_teclas values  ('1', '317', '1', '', 'Editar Item', '[EDITAR_PRODUTO]', now(), 'F', 'F');
+update cliente set flaginativo = 'F' where flaginativo = 'T';
